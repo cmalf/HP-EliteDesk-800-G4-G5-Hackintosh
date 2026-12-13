@@ -63,7 +63,7 @@ DeviceProperties -> Add -> PciRoot(0x0)/Pci(0x2,0x0)
 | `framebuffer-con2-index` | Data | `03000000` | `03000000` |
 | `framebuffer-con2-type` | Data | `00080000` | `00080000` |
 | `framebuffer-patch-enable` | Data | `01000000` | `01000000` |
-| `graphic-options` | Data | `C0000000` | `C0000000` |
+| `graphic-options` | Data | `0C000000` | `0C000000` |
 
 ## Boot Arguments
 
